@@ -14,10 +14,10 @@ export const site = {
     denomination: '[DÉNOMINATION]',
     form: '[FORME JURIDIQUE]',
     address: '[ADRESSE DU SIÈGE]',
-    bce: "[NUMÉRO D'ENTREPRISE]",
-    vat: '[NUMÉRO DE TVA]',
+    bce: '1043.173.434', // repris de son flyer
+    vat: 'BE 1043.173.434',
     insurance: '[ASSURANCE]',
-    host: '[HÉBERGEUR]',
+    host: 'GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis',
     retention: '[DURÉE DE CONSERVATION DES DEMANDES]',
   },
 };
