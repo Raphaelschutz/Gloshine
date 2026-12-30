@@ -72,7 +72,7 @@ export function VisitForm() {
           <option value="" disabled>Choisir</option>
           <option>Appartement</option>
           <option>Maison</option>
-          <option>Logement Airbnb ou location courte durée</option>
+          <option>Location courte durée</option>
           <option>Autre</option>
         </select>
       </label>

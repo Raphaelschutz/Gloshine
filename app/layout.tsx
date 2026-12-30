@@ -23,7 +23,7 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: `${site.name} : nettoyage à domicile et ménages Airbnb à Liège et Bruxelles`,
+  title: `${site.name} : nettoyage à domicile à Liège et Bruxelles`,
   description: 'On passe d’abord chez vous, puis on vous propose un devis adapté à votre logement. Demandez une visite gratuite.',
   // À retirer au moment de la mise en ligne, une fois le site complété.
   robots: { index: false, follow: false },

@@ -14,7 +14,7 @@ export function Header() {
         </a>
         <nav className="nav" aria-label="Sections">
           <a href={`${base}/#services`}>Services</a>
-          <a href={`${base}/#airbnb`}>Airbnb</a>
+          <a href={`${base}/#pourquoi`}>Pourquoi nous</a>
           <a href={`${base}/#apropos`}>À propos</a>
           <a href={`${base}/#zones`}>Zones</a>
           <a href={`${base}/#faq`}>FAQ</a>

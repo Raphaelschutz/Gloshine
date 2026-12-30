@@ -6,7 +6,7 @@ import { Scenes } from '@/components/Scenes';
 import { StickyCta } from '@/components/StickyCta';
 import { VisitForm } from '@/components/VisitForm';
 import Image from 'next/image';
-import { airbnb, apropos, faq, hero, images, services, steps, zones } from '@/content/site';
+import { apropos, faq, hero, images, pourquoi, services, steps, zones } from '@/content/site';
 
 const Check = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -54,17 +54,17 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="section section-soft" id="airbnb">
+          <section className="section section-soft" id="pourquoi">
             <div className="wrap airbnb">
               <div>
-                <p className="eyebrow" data-anim="apparition">Airbnb et conciergeries</p>
-                <h2 data-anim="apparition">{airbnb.title}</h2>
+                <p className="eyebrow" data-anim="apparition">Pourquoi nous</p>
+                <h2 data-anim="apparition">{pourquoi.title}</h2>
                 <div className="photo photo-wide" data-anim="photo" data-parallax>
-                  <Image src={images.airbnb.src} alt={images.airbnb.alt} fill sizes="(min-width: 960px) 45vw, 100vw" />
+                  <Image src={images.pourquoi.src} alt={images.pourquoi.alt} fill sizes="(min-width: 960px) 45vw, 100vw" />
                 </div>
               </div>
               <ul className="checklist">
-                {airbnb.points.map((point) => (
+                {pourquoi.points.map((point) => (
                   <li key={point.text} data-anim="carte">
                     <Check />
                     {point.text}
