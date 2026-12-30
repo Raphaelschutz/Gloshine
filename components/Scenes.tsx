@@ -42,8 +42,8 @@ export function Scenes({ children }: { children: React.ReactNode }) {
           const etincelle = document.querySelector('.header [data-anim="etincelle"]');
           if (etincelle) {
             gsap.timeline({ delay: intro ? 3.2 : 0.3 })
-              .fromTo(etincelle, { scale: 0.5, rotation: -45 }, { scale: 1.25, rotation: 0, duration: 0.35, ease: 'power2.out', svgOrigin: '108 32' })
-              .to(etincelle, { scale: 1, duration: 0.3, ease: 'power2.inOut', svgOrigin: '108 32' });
+              .fromTo(etincelle, { scale: 0.5, rotation: -45 }, { scale: 1.25, rotation: 0, duration: 0.35, ease: 'power2.out', svgOrigin: '788 62' })
+              .to(etincelle, { scale: 1, duration: 0.3, ease: 'power2.inOut', svgOrigin: '788 62' });
           }
 
           // Grand dégradé de fond : parallaxe lente sur toute la page.
