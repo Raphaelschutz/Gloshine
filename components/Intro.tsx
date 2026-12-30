@@ -35,8 +35,8 @@ export function Intro() {
       const words = SplitText.create('.intro-slogan', { type: 'words' }).words;
       const tl = gsap.timeline({ onComplete: finish });
       tl.from('.intro-logo', { y: 18, opacity: 0, duration: 0.55, ease: 'power3.out' })
-        .fromTo('[data-anim="etincelle"]', { scale: 0.4, rotation: -60 }, { scale: 1.3, rotation: 0, duration: 0.35, ease: 'power2.out', svgOrigin: '108 32' }, '-=0.15')
-        .to('[data-anim="etincelle"]', { scale: 1, duration: 0.25, ease: 'power2.inOut', svgOrigin: '108 32' })
+        .fromTo('[data-anim="etincelle"]', { scale: 0.4, rotation: -60 }, { scale: 1.3, rotation: 0, duration: 0.35, ease: 'power2.out', svgOrigin: '788 62' }, '-=0.15')
+        .to('[data-anim="etincelle"]', { scale: 1, duration: 0.25, ease: 'power2.inOut', svgOrigin: '788 62' })
         .from(words, { y: 18, opacity: 0, duration: 0.45, stagger: 0.04, ease: 'power3.out' }, '-=0.45')
         .addLabel('sortie', '+=1.05')
         .to(el, { yPercent: -100, duration: 0.65, ease: 'power4.inOut' }, 'sortie');

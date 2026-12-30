@@ -1,23 +1,24 @@
 /* Thème clair par défaut. Toutes les couleurs du site passent par ces variables. */
 :root {
   --bg: #ffffff;
-  --bg-soft: #eef6fc;
+  --bg-soft: #eef3f9;
   --card: #ffffff;
-  --text: #111418;
-  --text-2: #4a5560;
-  --brand-a: #0b4f8a;
-  --brand-b: #187a40;
-  --link: #0b4f8a;
-  --accent: #187a40;
+  --text: #0b1f3f;
+  --text-2: #475569;
+  --brand-a: #0b1f3f;
+  --brand-b: #1f5fae;
+  --link: #1f5fae;
+  --accent: #1f5fae;
   --on-brand: #ffffff;
-  --border: #d5dde4;
-  --placeholder: #4a5560;
-  --shadow: rgb(17 20 24 / 0.22);
+  --border: #d5deea;
+  --placeholder: #475569;
+  --shadow: rgb(11 31 63 / 0.22);
   --aurora-opacity: 0.16;
-  --logo-gsc: #ffffff;
-  --logo-name: #0b4f8a;
-  --logo-cleaning: #187a40;
-  --logo-spark: #ffffff;
+  --logo-a: #1f5fae;
+  --logo-b: #0b1f3f;
+  --logo-argent: #8a9ab3;
+  --logo-cleaning: #0b1f3f;
+  --logo-etoile: #0b1f3f;
   --gradient: linear-gradient(135deg, var(--brand-a), var(--brand-b));
   --gutter: 20px;
   --display: var(--font-display), system-ui, sans-serif;
@@ -28,44 +29,48 @@
 /* Thème sombre : choisi par le visiteur, ou suivi du système si le script n'a pas pu tourner. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #111418;
-    --bg-soft: #1a2027;
-    --card: #1a2027;
+    --bg: #081630;
+    --bg-soft: #10284d;
+    --card: #10284d;
     --text: #ffffff;
-    --text-2: #b8c4cf;
-    --brand-a: #2e9bd6;
-    --brand-b: #4cc36e;
-    --link: #2e9bd6;
-    --accent: #4cc36e;
-    --on-brand: #111418;
-    --border: #2c3540;
-    --placeholder: #b8c4cf;
+    --text-2: #c2cedf;
+    --brand-a: #5aa9f0;
+    --brand-b: #bfe0ff;
+    --link: #5aa9f0;
+    --accent: #5aa9f0;
+    --on-brand: #0b1f3f;
+    --border: #23406b;
+    --placeholder: #c2cedf;
     --shadow: rgb(0 0 0 / 0.45);
     --aurora-opacity: 0.22;
-    --logo-gsc: #111418;
-    --logo-name: #ffffff;
-    --logo-cleaning: #4cc36e;
+    --logo-a: #5aa9f0;
+    --logo-b: #ffffff;
+    --logo-argent: #c9d3e0;
+    --logo-cleaning: #ffffff;
+    --logo-etoile: #ffffff;
     color-scheme: dark;
   }
 }
 :root[data-theme='dark'] {
-  --bg: #111418;
-  --bg-soft: #1a2027;
-  --card: #1a2027;
+  --bg: #081630;
+  --bg-soft: #10284d;
+  --card: #10284d;
   --text: #ffffff;
-  --text-2: #b8c4cf;
-  --brand-a: #2e9bd6;
-  --brand-b: #4cc36e;
-  --link: #2e9bd6;
-  --accent: #4cc36e;
-  --on-brand: #111418;
-  --border: #2c3540;
-  --placeholder: #b8c4cf;
+  --text-2: #c2cedf;
+  --brand-a: #5aa9f0;
+  --brand-b: #bfe0ff;
+  --link: #5aa9f0;
+  --accent: #5aa9f0;
+  --on-brand: #0b1f3f;
+  --border: #23406b;
+  --placeholder: #c2cedf;
   --shadow: rgb(0 0 0 / 0.45);
   --aurora-opacity: 0.22;
-  --logo-gsc: #111418;
-  --logo-name: #ffffff;
-  --logo-cleaning: #4cc36e;
+  --logo-a: #5aa9f0;
+  --logo-b: #ffffff;
+  --logo-argent: #c9d3e0;
+  --logo-cleaning: #ffffff;
+  --logo-etoile: #ffffff;
   color-scheme: dark;
 }
 
@@ -122,7 +127,7 @@ a { color: var(--link); }
 /* En-tête */
 .header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--border); transition: background-color 0.25s ease, border-color 0.25s ease; }
 .header-inner { display: flex; align-items: center; gap: 12px; min-height: 68px; }
-.header .logo { width: 172px; height: auto; display: block; }
+.header .logo { width: 150px; height: auto; display: block; }
 .nav { display: none; gap: 26px; margin-left: auto; }
 .nav a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
 .nav a:hover { color: var(--link); }
