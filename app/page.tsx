@@ -55,7 +55,7 @@ export default function Home() {
           </section>
 
           <section className="section section-soft" id="pourquoi">
-            <div className="wrap airbnb">
+            <div className="wrap pourquoi">
               <div>
                 <p className="eyebrow" data-anim="apparition">Pourquoi nous</p>
                 <h2 data-anim="apparition">{pourquoi.title}</h2>

@@ -165,8 +165,8 @@ html[data-intro='1'] .intro.intro-js { animation: none; }
 .card-index { display: inline-grid; place-items: center; width: 44px; height: 44px; margin-bottom: 22px; border-radius: 14px; background: var(--gradient); color: var(--on-brand); font: 600 1.05rem/1 var(--display); }
 .card p { margin-top: 10px; color: var(--text-2); }
 
-/* Airbnb */
-.airbnb { display: grid; gap: 36px; }
+/* Pourquoi nous */
+.pourquoi { display: grid; gap: 36px; }
 .checklist { display: grid; gap: 12px; }
 .apropos { display: grid; gap: 36px; }
 .apropos-visual { aspect-ratio: 4 / 5; max-height: 72vh; width: 100%; }
@@ -251,7 +251,7 @@ html[data-intro='1'] .intro.intro-js { animation: none; }
   .hero { grid-template-columns: 1.5fr 0.75fr; align-items: center; gap: 56px; }
   .hero h1 { font-size: clamp(3.2rem, 5vw, 4.9rem); }
   .hero-visual { aspect-ratio: 4 / 5; }
-  .airbnb { grid-template-columns: 1fr 1fr; align-items: start; gap: 64px; }
+  .pourquoi { grid-template-columns: 1fr 1fr; align-items: start; gap: 64px; }
   .apropos { grid-template-columns: 1.1fr 0.9fr; align-items: center; gap: 72px; }
   .apropos-visual { max-height: none; }
   /* Sur ordinateur, le même bouton unique flotte en bas à droite (le coin de l'en-tête est à la bascule de thème). */
