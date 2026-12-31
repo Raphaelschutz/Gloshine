@@ -4,7 +4,7 @@ import { FormEvent, useState } from 'react';
 import Link from 'next/link';
 import { Spark } from '@/components/PrimaryButton';
 import { site } from '@/content/site';
-import { isStatic } from '@/lib/base';
+import { formEndpoint, isStatic } from '@/lib/base';
 
 type Status = 'idle' | 'sending' | 'sent' | 'not_configured' | 'error';
 
@@ -28,7 +28,7 @@ export function VisitForm() {
     }
     setStatus('sending');
     try {
-      const response = await fetch('/api/devis', {
+      const response = await fetch(formEndpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...Object.fromEntries(data), consent: data.get('consent') === 'on' }),

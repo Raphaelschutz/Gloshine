@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import { site } from '@/content/site';
+import { isProd } from '@/lib/base';
 import './globals.css';
 
 // Polices auto-hébergées : aucun appel à fonts.googleapis.com (RGPD).
@@ -25,8 +26,9 @@ const inter = localFont({
 export const metadata: Metadata = {
   title: `${site.name} : nettoyage à domicile à Liège et Bruxelles`,
   description: 'On passe d’abord chez vous, puis on vous propose un devis adapté à votre logement. Demandez une visite gratuite.',
-  // À retirer au moment de la mise en ligne, une fois le site complété.
-  robots: { index: false, follow: false },
+  // Indexé seulement sur gloshinecleaning.be ; la copie de test (GitHub) reste invisible pour Google.
+  robots: isProd ? { index: true, follow: true } : { index: false, follow: false },
+  ...(isProd && { metadataBase: new URL('https://gloshinecleaning.be'), alternates: { canonical: '/' } }),
 };
 
 export const viewport: Viewport = {

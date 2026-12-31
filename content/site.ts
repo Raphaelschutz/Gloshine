@@ -1,4 +1,4 @@
-import { base } from '@/lib/base';
+import { base, isProd } from '@/lib/base';
 
 // Tout le contenu du site. Identité validée par Glody : ne rien ajouter qui ne vienne pas de lui.
 // Les valeurs entre crochets sont des emplacements à remplir, affichés tels quels sur le site.
@@ -18,7 +18,9 @@ export const site = {
     bce: '1043.173.434', // repris de son flyer
     vat: 'BE 1043.173.434',
     insurance: '', // à compléter : la section est masquée tant que c'est vide
-    host: 'GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis',
+    host: isProd
+      ? 'OVH SAS, 2 rue Kellermann, 59100 Roubaix, France'
+      : 'GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis',
     retention: '', // à compléter : la section est masquée tant que c'est vide
   },
 };
