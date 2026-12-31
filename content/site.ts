@@ -5,20 +5,21 @@ import { base } from '@/lib/base';
 
 export const site = {
   name: 'Glo Shine Cleaning',
-  domain: 'glo-shine.be',
+  domain: 'gloshinecleaning.be', // commandé chez OVH le 30/12/2026
   tagline: 'Nettoyage à domicile à Liège et Bruxelles',
   phone: { label: '+32 465 86 85 53', href: 'tel:+32465868553' },
   cta: 'Demander une visite gratuite',
   email: 'contact.gloshine@gmail.com', // celle du flyer, en attendant une adresse définitive
   legal: {
-    denomination: '[DÉNOMINATION]',
-    form: '[FORME JURIDIQUE]',
+    denomination: 'Glo Shine Cleaning', // nom de son profil OVH ; à confirmer à la BCE
+    responsable: 'Glody Mbieme',
+    form: '', // à compléter (nom propre ou société) : la ligne est masquée tant que c'est vide
     address: 'Rue Hesbaye 248, 4000 Liège', // donnée par Raphaël le 31/12/2026
     bce: '1043.173.434', // repris de son flyer
     vat: 'BE 1043.173.434',
-    insurance: '[ASSURANCE]',
+    insurance: '', // à compléter : la section est masquée tant que c'est vide
     host: 'GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis',
-    retention: '[DURÉE DE CONSERVATION DES DEMANDES]',
+    retention: '', // à compléter : la section est masquée tant que c'est vide
   },
 };
 

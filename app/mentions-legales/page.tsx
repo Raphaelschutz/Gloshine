@@ -11,12 +11,11 @@ export default function MentionsLegales() {
       <Header />
       <main className="legal">
         <h1>Mentions légales</h1>
-        <p>Page à compléter, puis à faire relire avant la mise en ligne.</p>
-
         <h2>Éditeur du site</h2>
         <ul>
           <li>Dénomination : {site.legal.denomination}</li>
-          <li>Forme juridique : {site.legal.form}</li>
+          <li>Responsable : {site.legal.responsable}</li>
+          {site.legal.form && <li>Forme juridique : {site.legal.form}</li>}
           <li>Adresse du siège : {site.legal.address}</li>
           <li>Numéro d’entreprise (BCE) : {site.legal.bce}</li>
           <li>Numéro de TVA : {site.legal.vat}</li>
@@ -24,8 +23,12 @@ export default function MentionsLegales() {
           <li>Email : {site.email}</li>
         </ul>
 
-        <h2>Assurance</h2>
-        <p>{site.legal.insurance}</p>
+        {site.legal.insurance && (
+          <>
+            <h2>Assurance</h2>
+            <p>{site.legal.insurance}</p>
+          </>
+        )}
 
         <h2>Hébergement</h2>
         <p>{site.legal.host}</p>
