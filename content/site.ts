@@ -13,7 +13,7 @@ export const site = {
   legal: {
     denomination: '[DÉNOMINATION]',
     form: '[FORME JURIDIQUE]',
-    address: '[ADRESSE DU SIÈGE]',
+    address: 'Rue Hesbaye 248, 4000 Liège', // donnée par Raphaël le 31/12/2026
     bce: '1043.173.434', // repris de son flyer
     vat: 'BE 1043.173.434',
     insurance: '[ASSURANCE]',
