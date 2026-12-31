@@ -6,7 +6,7 @@ import { Scenes } from '@/components/Scenes';
 import { StickyCta } from '@/components/StickyCta';
 import { VisitForm } from '@/components/VisitForm';
 import Image from 'next/image';
-import { apropos, faq, hero, images, pourquoi, services, steps, zones } from '@/content/site';
+import { apropos, avis, faq, hero, images, pourquoi, services, steps, zones } from '@/content/site';
 
 const Check = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -141,7 +141,21 @@ export default function Home() {
             <div className="wrap">
               <p className="eyebrow" data-anim="apparition">Avis clients</p>
               <h2 data-anim="apparition">Ce qu’en disent nos clients</h2>
-              <div className="placeholder reviews" data-anim="apparition">[AVIS GOOGLE À VENIR]</div>
+              <ul className="cards reviews">
+                {avis.map((a) => (
+                  <li key={a.nom} className="card review" data-anim="carte">
+                    <figure>
+                      <blockquote>
+                        <p>{`«\u00a0${a.texte}\u00a0»`}</p>
+                      </blockquote>
+                      <figcaption>
+                        <strong>{a.nom}</strong>
+                        <span>{a.prestation}</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                ))}
+              </ul>
             </div>
           </section>
 

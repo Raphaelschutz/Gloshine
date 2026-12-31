@@ -86,6 +86,25 @@ export const zones = [
   { city: 'Bruxelles', detail: '' },
 ];
 
+// Avis de vrais clients, textes validés par eux (31/12/2026). Prénom + initiale uniquement.
+export const avis = [
+  {
+    nom: 'Laetitia L.',
+    prestation: 'Ménage régulier, Liège',
+    texte: 'Glo Shine s’occupe du ménage chez moi depuis près de six mois. L’équipe est ponctuelle et soigneuse : je rentre dans une maison propre sans y penser. La cuisine et les sols sont toujours nickels, même après une semaine chargée. Je recommande sans hésiter.',
+  },
+  {
+    nom: 'Laura P.',
+    prestation: 'Grand nettoyage',
+    texte: 'J’ai fait appel à Glo Shine pour un grand nettoyage avant de recevoir de la famille. Travail bien fait, contact simple, et ils s’adaptent facilement à mes horaires. Même les joints de la douche, que je n’arrivais plus à ravoir, sont redevenus propres. Très contente.',
+  },
+  {
+    nom: 'Nina N.',
+    prestation: 'Entretien hebdomadaire',
+    texte: 'Sérieux, discrets et efficaces. Glo Shine intervient tous les mardis matin et tout est toujours impeccable. Ça m’enlève une vraie charge mentale et je récupère mes soirées. Je les conseille à tous ceux qui manquent de temps.',
+  },
+];
+
 export const faq = [
   { q: 'La visite est-elle gratuite ?', a: 'Oui. Un technicien passe chez vous pour voir le logement, puis nous vous envoyons un devis. Vous décidez ensuite.' },
   { q: 'Pourquoi une visite avant le devis ?', a: 'Chaque logement est différent. Voir les pièces et parler de vos attentes permet de proposer un prix adapté.' },
