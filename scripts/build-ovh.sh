@@ -8,5 +8,6 @@ trap 'mv "$tmp/api" app/api' EXIT
 rm -rf out a-envoyer-ovh
 OVH=1 npx next build
 cp ovh/devis.php out/devis.php
+cp ovh/.htaccess out/.htaccess
 mv out a-envoyer-ovh
 echo "Prêt : dossier a-envoyer-ovh/ (à mettre dans www sur OVH)"
