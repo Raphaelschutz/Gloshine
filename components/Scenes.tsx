@@ -4,9 +4,10 @@ import { useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
+import { DrawSVGPlugin } from 'gsap/DrawSVGPlugin';
 import { useGSAP } from '@gsap/react';
 
-gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText);
+gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText, DrawSVGPlugin);
 
 // Enveloppe animée de la page. Le contenu reste rendu côté serveur et lisible sans JavaScript.
 // Règles : seulement transform et opacity, rien sur le bouton principal, rien d'épinglé,
@@ -70,6 +71,21 @@ export function Scenes({ children }: { children: React.ReactNode }) {
             const amplitude = ordinateur ? 6 : 4;
             gsap.fromTo(img, { yPercent: -amplitude }, { yPercent: amplitude, ease: 'none', scrollTrigger: { trigger: img.parentElement, start: 'top bottom', end: 'bottom top', scrub: 0.4 } });
           });
+
+          // Bonhomme au trait des étapes : chaque scène se dessine au défilement.
+          // Ordinateur (4 colonnes) : les scènes se dessinent l'une après l'autre. Téléphone : chacune à son arrivée.
+          const dessin = (tl: gsap.core.Timeline, svg: Element) => {
+            tl.from(svg.querySelectorAll('[data-trait]'), { drawSVG: '0%', duration: 1, stagger: 0.3, ease: 'none' });
+            const brille = svg.querySelectorAll('[data-brille]');
+            if (brille.length) tl.from(brille, { scale: 0, transformOrigin: '50% 50%', duration: 0.5, stagger: 0.15, ease: 'back.out(3)' });
+          };
+          const bonshommes = gsap.utils.toArray<SVGElement>('.bonhomme');
+          if (ordinateur && bonshommes.length) {
+            const tl = gsap.timeline({ scrollTrigger: { trigger: '.steps-wrap', start: 'top 80%', end: 'bottom 45%', scrub: 0.6 } });
+            bonshommes.forEach((svg) => dessin(tl, svg));
+          } else {
+            bonshommes.forEach((svg) => dessin(gsap.timeline({ scrollTrigger: { trigger: svg, start: 'top 92%', end: 'top 40%', scrub: 0.6 } }), svg));
+          }
 
           // Cartes en cascade.
           gsap.set('[data-anim="carte"]', { y: 30, opacity: 0 });

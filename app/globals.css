@@ -268,17 +268,8 @@ html[data-intro='1'] .intro.intro-js { animation: none; }
   .step-num { left: 0; top: -76px; }
 }
 
-/* Visite de la maison au défilement (components/Maison.tsx) */
-.maison-scene { display: grid; gap: 18px; padding: 0 clamp(16px, 4vw, 40px); }
-.maison-piece { position: relative; margin: 0; overflow: hidden; border-radius: 24px; aspect-ratio: 16 / 9; }
-.maison-piece img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.maison-legende { position: absolute; left: 0; right: 0; bottom: 0; padding: 48px 24px 24px; color: #fff; font: 600 clamp(1.4rem, 3.2vw, 2.6rem)/1.15 var(--display); background: linear-gradient(transparent, rgba(8, 22, 48, 0.72)); }
-.maison-eclat { display: none; }
-.maison-mention { margin: 0; font-size: 0.8rem; color: var(--text-2); }
-.maison.is-anim { height: 420vh; }
-.maison.is-anim .maison-scene { position: sticky; top: 0; height: 100vh; height: 100svh; padding: 0; display: block; overflow: hidden; }
-.maison.is-anim .maison-piece { position: absolute; inset: 0; border-radius: 0; aspect-ratio: auto; }
-.maison.is-anim .maison-legende { text-align: center; bottom: 12vh; background: none; text-shadow: 0 2px 24px rgba(8, 22, 48, 0.6); }
-.maison.is-anim .maison-eclat { display: block; position: absolute; inset: 0; opacity: 0; pointer-events: none; background: radial-gradient(circle at 50% 50%, #fff6dc 0%, #ffd98a 45%, rgba(255, 196, 90, 0.85) 100%); }
-.maison.is-anim .maison-mention { position: absolute; right: 16px; bottom: 12px; color: rgba(255, 255, 255, 0.8); }
-@media (max-width: 700px) { .maison.is-anim .maison-legende { bottom: 20vh; padding: 0 20px; } }
+/* Bonhomme au trait des étapes (components/Bonhomme.tsx) */
+.bonhomme { display: block; width: 100%; max-width: 240px; height: auto; margin: 0 0 14px; color: var(--brand-b); }
+.bonhomme [data-trait] { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.bonhomme .sol { stroke: var(--border); }
+.bonhomme [data-brille] { fill: var(--logo-etoile, var(--brand-b)); stroke: none; }
