@@ -1,6 +1,5 @@
 import { Bonhomme } from '@/components/Bonhomme';
 import { Footer } from '@/components/Footer';
-import { Trait } from '@/components/Trait';
 import { Header } from '@/components/Header';
 import { Intro } from '@/components/Intro';
 import { CallLink, PrimaryButton } from '@/components/PrimaryButton';
@@ -25,7 +24,6 @@ export default function Home() {
       <Scenes>
         <div className="aurora" data-anim="aurore" aria-hidden="true" />
         <main id="contenu">
-          <Trait />
           {/* Accueil : le titre, l'accroche et le bouton sont visibles dès le premier affichage. */}
           <section className="wrap hero" id="accueil">
             <div>
