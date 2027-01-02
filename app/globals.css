@@ -7,6 +7,7 @@
   --text-2: #475569;
   --brand-a: #0b1f3f;
   --brand-b: #1f5fae;
+  --trait: #5aa9f0;
   --link: #1f5fae;
   --accent: #1f5fae;
   --on-brand: #ffffff;
@@ -36,6 +37,7 @@
     --text-2: #c2cedf;
     --brand-a: #5aa9f0;
     --brand-b: #bfe0ff;
+  --trait: #5aa9f0;
     --link: #5aa9f0;
     --accent: #5aa9f0;
     --on-brand: #0b1f3f;
@@ -273,3 +275,15 @@ html[data-intro='1'] .intro.intro-js { animation: none; }
 .bonhomme [data-trait] { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .bonhomme .sol { stroke: var(--border); }
 .bonhomme [data-brille] { fill: var(--logo-etoile, var(--brand-b)); stroke: none; }
+
+/* Trait qui parcourt le site, tiré par une raclette (components/Trait.tsx) */
+main#contenu { position: relative; }
+main#contenu > section > .wrap, main#contenu > .wrap { position: relative; z-index: 2; }
+.trait-site { display: none; }
+.trait-site.is-actif { display: block; position: absolute; top: 0; left: 0; width: 100%; z-index: 1; pointer-events: none; overflow: visible; }
+.trait-ligne { fill: none; stroke: var(--trait); stroke-width: 7; stroke-linecap: round; opacity: 0.55; }
+.trait-lame { fill: var(--brand-a); }
+.trait-manche { stroke: var(--brand-a); stroke-width: 3; stroke-linecap: round; fill: none; }
+.trait-bout { fill: var(--trait); }
+.trait-etoile { fill: var(--trait); }
+@media (max-width: 700px) { .trait-ligne { stroke-width: 4; } }

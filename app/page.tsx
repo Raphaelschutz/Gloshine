@@ -1,5 +1,6 @@
 import { Bonhomme } from '@/components/Bonhomme';
 import { Footer } from '@/components/Footer';
+import { Trait } from '@/components/Trait';
 import { Header } from '@/components/Header';
 import { Intro } from '@/components/Intro';
 import { CallLink, PrimaryButton } from '@/components/PrimaryButton';
@@ -7,7 +8,7 @@ import { Scenes } from '@/components/Scenes';
 import { StickyCta } from '@/components/StickyCta';
 import { VisitForm } from '@/components/VisitForm';
 import Image from 'next/image';
-import { apropos, avis, faq, hero, images, pourquoi, services, steps, zones } from '@/content/site';
+import { apropos, faq, hero, images, pourquoi, services, steps, zones } from '@/content/site';
 
 const Check = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -24,6 +25,7 @@ export default function Home() {
       <Scenes>
         <div className="aurora" data-anim="aurore" aria-hidden="true" />
         <main id="contenu">
+          <Trait />
           {/* Accueil : le titre, l'accroche et le bouton sont visibles dès le premier affichage. */}
           <section className="wrap hero" id="accueil">
             <div>
@@ -139,27 +141,6 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="section section-soft" id="avis">
-            <div className="wrap">
-              <p className="eyebrow" data-anim="apparition">Avis clients</p>
-              <h2 data-anim="apparition">Ce qu’en disent nos clients</h2>
-              <ul className="cards reviews">
-                {avis.map((a) => (
-                  <li key={a.nom} className="card review" data-anim="carte">
-                    <figure>
-                      <blockquote>
-                        <p>{`«\u00a0${a.texte}\u00a0»`}</p>
-                      </blockquote>
-                      <figcaption>
-                        <strong>{a.nom}</strong>
-                        <span>{a.prestation}</span>
-                      </figcaption>
-                    </figure>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
 
           <section className="section" id="faq">
             <div className="wrap">

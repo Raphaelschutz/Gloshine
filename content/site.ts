@@ -90,6 +90,7 @@ export const zones = [
 ];
 
 // Avis de vrais clients, textes validés par eux (31/12/2026). Prénom + initiale uniquement.
+// Section retirée du site le 02/01/2027 à la demande de Raphaël (données gardées pour plus tard).
 export const avis = [
   {
     nom: 'Laetitia L.',
