@@ -58,6 +58,19 @@ export const apropos = {
   ],
 };
 
+// Visite au défilement : 4 images d'illustration générées (pas un chantier réel, d'où la mention).
+// origine = le point vers lequel la caméra avance (la porte de la pièce suivante).
+export const maison = {
+  label: 'Visite d’une maison entretenue',
+  mention: 'Images d’illustration',
+  pieces: [
+    { image: `${base}/maison/entree`, origine: '50% 48%', texte: 'Vous rentrez chez vous.', alt: 'Hall d’entrée lumineux, escalier en bois, bottes d’enfant rangées' },
+    { image: `${base}/maison/salon`, origine: '50% 50%', texte: 'Tout est propre, tout est à sa place.', alt: 'Salon au parquet en chevrons, canapé vert sauge et cheminée en marbre' },
+    { image: `${base}/maison/cuisine`, origine: '51% 55%', texte: 'La cuisine brille, jusqu’au robinet.', alt: 'Cuisine vert sauge au soleil, robinet en laiton qui brille' },
+    { image: `${base}/maison/salle-de-bain`, origine: '50% 50%', texte: 'Il ne vous reste qu’à souffler.', alt: 'Salle de bain avec baignoire et miroir rond dans la lumière du soir' },
+  ],
+};
+
 export const services = [
   { title: 'Ménage régulier', text: 'Un entretien de votre logement à la fréquence qui vous convient.' },
   { title: 'Grand nettoyage', text: 'Un nettoyage complet, pièce par pièce, quand le logement en a besoin.' },

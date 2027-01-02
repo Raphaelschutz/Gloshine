@@ -1,6 +1,7 @@
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
 import { Intro } from '@/components/Intro';
+import { Maison } from '@/components/Maison';
 import { CallLink, PrimaryButton } from '@/components/PrimaryButton';
 import { Scenes } from '@/components/Scenes';
 import { StickyCta } from '@/components/StickyCta';
@@ -37,6 +38,8 @@ export default function Home() {
               <Image src={images.hero.src} alt={images.hero.alt} fill priority sizes="(min-width: 960px) 40vw, 100vw" />
             </div>
           </section>
+
+          <Maison />
 
           <section className="section" id="services">
             <div className="wrap">
